@@ -1,0 +1,26 @@
+/* Make the gradient cover the full page */
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+
+  background: linear-gradient(109.36deg, #713991 0%, #2C133D 43.09%, #2C133D 74.28%);
+  color: #ffffff;
+}
+
+#root {
+  max-width: 100%;
+  text-align: center;
+  padding: 2rem;
+}
+
+.modal {
+  position: fixed;
+  top: 30%;
+  left: 40%;
+  background: white;
+  padding: 20px;
+  border: 1px solid #ccc;
+}
